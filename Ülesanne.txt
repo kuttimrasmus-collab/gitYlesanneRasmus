@@ -2,7 +2,7 @@
 Vastus: Git on tööriist, millega hoitakse projekti muudatusi järjes ja saab koos teistega töötada.
 
 2. Selgita mis on masiiv
-Vastus:
+Vastus: Massiiv on koht, kuhu saab panna mitu väärtust ühe nime alla.
 
 3. Selgita mis on sum-i ülesanne 
 Vastus:
