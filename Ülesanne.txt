@@ -8,7 +8,7 @@ Vastus: Masiiv on põhimõtteliselt andmede tabel ehk ta siseldab erinevaid andm
 Vastus: Sum summerib arvusi kokku ehk liidab neid.
 
 4. Selgita mida tšukkel teeb 
-Vastus 
+Vastus: Tšukkel teeb ühte ja sama tegevust mittu korda või lõpmatult.
 
 5.Too näide tingimuslausest (if-else).
 Vastus:
