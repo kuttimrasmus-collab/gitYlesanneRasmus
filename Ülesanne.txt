@@ -5,7 +5,7 @@ Vastus: Git´i kasutatakse et teha versioonihaludse projektis, näiteks ettevalm
 Vastus: Masiiv on põhimõtteliselt andmede tabel ehk ta siseldab erinevaid andmeid enda sees.
 
 3. Selgita mis on sum-i ülesanne 
-Vastus:
+Vastus: Sum summerib arvusi kokku ehk liidab neid.
 
 4. Selgita mida tšukkel teeb 
 Vastus 
