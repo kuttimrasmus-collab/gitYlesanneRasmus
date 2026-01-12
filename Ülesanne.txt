@@ -12,3 +12,7 @@ Vastus: Tšukkel teeb ühte ja sama tegevust mittu korda või lõpmatult.
 
 5.Too näide tingimuslausest (if-else).
 Vastus:
+if x==5:
+  print("X on 5")
+else:
+  print("X pole 5")
