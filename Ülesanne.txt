@@ -5,7 +5,7 @@ Vastus: Git on tööriist, millega hoitakse projekti muudatusi järjes ja saab k
 Vastus: Massiiv on koht, kuhu saab panna mitu väärtust ühe nime alla.
 
 3. Selgita mis on sum-i ülesanne 
-Vastus:
+Vastus: Sum leiab arvude summa ehk liidab need kokku.
 
 4. Selgita mida tšukkel teeb 
 Vastus 
