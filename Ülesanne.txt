@@ -11,4 +11,8 @@ Vastus: Sum leiab arvude summa ehk liidab need kokku.
 Vastus: Tsükkel kordab sama tegevust mitu korda.
 
 5.Too näide tingimuslausest (if-else).
-Vastus:
+Vastus: 
+if x > 10:
+    print("Suur arv")
+else:
+    print("Väike arv")
