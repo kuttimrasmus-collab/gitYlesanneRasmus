@@ -1,5 +1,5 @@
 1. Selgita, mis on Git ja milleks seda kasutatakse.
-Vastus :
+Vastus: Git´i kasutatakse et teha versioonihaludse projektis, näiteks ettevalmistada uusi versiooni jne.
 
 2. Selgita mis on masiiv
 Vastus:
