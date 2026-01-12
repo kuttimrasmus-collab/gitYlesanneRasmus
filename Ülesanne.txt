@@ -1,5 +1,5 @@
 1. Selgita, mis on Git ja milleks seda kasutatakse.
-Vastus :
+Vastus: Git on tööriist, millega hoitakse projekti muudatusi järjes ja saab koos teistega töötada.
 
 2. Selgita mis on masiiv
 Vastus:
