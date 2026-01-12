@@ -8,7 +8,7 @@ Vastus: Massiiv on koht, kuhu saab panna mitu väärtust ühe nime alla.
 Vastus: Sum leiab arvude summa ehk liidab need kokku.
 
 4. Selgita mida tšukkel teeb 
-Vastus 
+Vastus: Tsükkel kordab sama tegevust mitu korda.
 
 5.Too näide tingimuslausest (if-else).
 Vastus:
